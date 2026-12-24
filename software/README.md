@@ -5,6 +5,6 @@
 ## מבנה
 
 - **`protocol-sim/`** — הדמיית פרוטוקול BB84 (סימולציה 1, מעיין): `alice.py`, `bob.py`, `common.py`. הבקרים התואמים נמצאים ב-`firmware/` שבשורש.
-- **`blinding-sim/`** — הדמיית הסנוור, ההגנה והממשק (סימולציה 2, אסיה): `bb84_blinding_sim.py` (ההדמיה), `analyze_tags.py` (ניתוח והכרעה), `bob_station.py` (לוגיקת ההכרעה), `bob_console.py` (מסוף ההדגמה), `gui_app.py` (כלי פיתוח).
+- **`blinding-sim/`** — הדמיית הסנוור, ההגנה והממשק (סימולציה 2, אסיה): `bb84_blinding_sim.py` (ההדמיה), `analyze_tags.py` (ניתוח והכרעה), `bob_station.py` (לוגיקת ההכרעה), `bob_console.py` (מסוף ההדגמה), `gui_app.py` (כלי פיתוח), 'test_design.py' (תכן גודל המדגם למבחנים).
 
 לכל סימולציה README משלה עם פרטי ההרצה.
